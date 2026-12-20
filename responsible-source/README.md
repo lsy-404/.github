@@ -1,6 +1,6 @@
 # Responsible Source
 
-[中文](#zh) · [English](#en) · [公开记录 / Public record](RECORD.md)
+[中文](#zh) · [English](#en)
 
 <a id="zh"></a>
 
@@ -33,5 +33,4 @@ Responsible Source (RS) is a source-available licensing framework. Each grant in
 | [授权条款](zh/TERMS.md) | [License terms](en/TERMS.md) |
 | [劳动保障](zh/ALE.md) | [Labor protections](en/ALE.md) |
 | [主体排除](zh/EXCLUSIONS.md) | [Party exclusions](en/EXCLUSIONS.md) |
-| [复核与申诉](zh/REVIEW.md) | [Review and appeals](en/REVIEW.md) |
 | [许可原文](reference/README.md) | [Reference texts](reference/README.md) |

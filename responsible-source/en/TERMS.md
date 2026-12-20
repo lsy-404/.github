@@ -2,17 +2,17 @@
 
 [Home](../README.md) · [中文](../zh/TERMS.md) · [Reference texts](../reference/README.md)
 
-If the two texts differ in meaning, the English terms control. Translation corrections belong in the [public record](../RECORD.md).
+If the two texts differ in meaning, the English terms control.
 
 ## 1. Scope and adoption
 
 The licensor reserves all rights not expressly granted. The grant covers only the works and releases named in the adoption notice and only to the extent the licensor controls the rights. Reading a page, obtaining a copy or receiving the base text cannot substitute for that notice. Other works under the same account require separate adoption.
 
-After [checking eligibility](FRAMEWORK.md), supply the following materials in order in one `LICENSE` file for each release.
+Each release must include the following in a single `LICENSE` file, in this order.
 
-1. The full grant name and a custom source-available license identifier, immediately followed by the bilingual prohibition in [section 1 of Party Exclusions](EXCLUSIONS.md). Include this notice exactly once at the start of the file, even when no decision is active.
-2. The licensor, copyright notices, work, release and date, covered paths, exceptions and third-party notices. Identify the RS edition and permanent commit link, one selected base text, applicable modules and the exclusion decisions adopted for this release with their scope and dates. State “no active decisions” when none are in force.
-3. These terms, the [review process](REVIEW.md), the rest of [Party Exclusions](EXCLUSIONS.md) and the complete adopted decisions, in both languages. For GPL or AGPL, include the full, unmodified [ALE 1.0](ALE.md) and its copyright notice. Append the complete selected English original under “Reference text, no separate grant.”
+1. The full grant name and a custom source-available license identifier, immediately followed by the bilingual prohibition in [section 1 of Party Exclusions](EXCLUSIONS.md). Include this notice exactly once at the start of the file.
+2. The licensor, copyright notices, work, release and date, covered paths, exceptions and third-party notices. Identify the RS edition and permanent commit link, one selected base text, applicable modules and restricted activities.
+3. These terms and the rest of [Party Exclusions](EXCLUSIONS.md), in both languages. For GPL or AGPL, include the full, unmodified [ALE 1.0](ALE.md) and its copyright notice. Append the complete selected English original under “Reference text, no separate grant.”
 
 An incomplete adoption notice creates no new RS grant. Section 4 addresses a distributor’s omission. Supply actual attribution separately and leave placeholders in the original intact. The manifesto and examples create no duties.
 
@@ -26,7 +26,7 @@ Acts requiring no permission from the rightsholder remain unaffected. Exercise o
 
 ## 3. Incorporation and priority
 
-The adoption notice identifies the work, release and single reference text. Sections 2 and 4–6 of RS govern recipients, transfer, suspension and restoration. Applicable modules govern their own proceedings and cannot expand the reference grant or scope of adoption. The following schedule specifies what is incorporated. Where ALE 1.0 applies, its section 6 governs conflicts. RS takes priority over the base text only to the extent of a conflict. Other incorporated conditions remain in effect. Within incorporated provisions, “this License” means the applicable RS conditional grant.
+The adoption notice identifies the work, release and single reference text. Sections 2 and 4–6 of RS govern recipients, transfer, suspension and restoration. Applicable modules cannot expand the reference grant or scope of adoption. The following schedule specifies what is incorporated. Where ALE 1.0 applies, its section 6 governs conflicts. RS takes priority over the base text only to the extent of a conflict. Other incorporated conditions remain in effect. Within incorporated provisions, “this License” means the applicable RS conditional grant.
 
 ### GPL-3.0 or AGPL-3.0
 
@@ -58,16 +58,14 @@ Pass the complete section 1 file and existing notices with each copy of covered 
 
 Covered modifications under the GPL or AGPL combination must retain that combination as a whole. MIT and Apache combinations allow separate terms for your own additions while preserving RS on the original material. Separate third-party material retains its own terms. Only contributors who control the relevant patent rights and have agreed to the grant confer them, subject to the incorporated claim limits and termination rules. Never presume another rightsholder’s consent. If obligations cannot be satisfied together, this grant does not permit distribution of the conflicting material.
 
-## 5. Breach and review
+## 5. Breach
 
-Exclusions operate within the scope and duration recorded with the release. A report or undecided new proposal alone cannot suspend rights. The review process governs interim relief on appeal.
+Section 5 of ALE 1.0 governs violations of that license and reauthorization.
 
 For breaches of incorporated provisions, apply the termination and restoration rules expressly incorporated by section 3. For failures to pass on RS documents or other grant conditions with no specific remedy, the licensor must give written notice of the facts and remedy. If uncured 30 calendar days after receipt, the affected permissions are suspended until correction, when they resume automatically. A cure period supplies no previously ungranted rights. A distributor’s loss of permission does not affect independently compliant downstream recipients.
 
-## 6. Editions and restoration
+## 6. Editions
 
-The [main repository](https://github.com/lsy-404/.github/tree/main/responsible-source) publishes revisions as they occur. The [public record](../RECORD.md) sets effective times. New adoptions fix the then-effective RS edition, text and exclusion decisions. Copies and covered modifications retain the edition received. New restrictions reach only later releases whose licensors can and do expressly adopt them. Independent grants, prior releases and third-party rights remain unaffected.
-
-At adoption each licensor also makes a conditional supplemental grant. When an exclusion expires, is withdrawn or is corrected as inapplicable, the affected party automatically receives permission from that moment under the remaining terms of that edition. Suspension pending review supplies only equivalent temporary permission for that period. No new download is required. Delayed recording cannot delay restoration. Restoration does not authorize past conduct or displace other independent restrictions. Section 5 of ALE 1.0 governs violations of that license and reauthorization.
+The [main repository](https://github.com/lsy-404/.github/tree/main/responsible-source) publishes revisions as they occur.Each release uses the RS edition and base text it includes. Copies and covered modifications retain the edition received. New restrictions reach only later releases whose licensors can and do expressly adopt them. Independent grants, prior releases and third-party rights remain unaffected.
 
 If a provision is unenforceable, independent provisions survive. This does not imply a separate grant under the enclosed standard license.

@@ -21,7 +21,7 @@ Before adoption, check the rights in third-party code, assets and contributions,
 
 ## Adoption and distribution
 
-For **GPL-3.0 under Responsible Source**, begin `LICENSE` with the full name, custom identifier and [bilingual prohibition](EXCLUSIONS.md). Follow with the scope and basis of the grant and the status of any exclusion decisions as specified in [section 1](TERMS.md).
+For **GPL-3.0 under Responsible Source**, begin `LICENSE` with the full name, custom identifier and [bilingual prohibition](EXCLUSIONS.md). Follow with the scope and basis of the grant as specified in [section 1](TERMS.md).
 
 > The licensor reserves all ungranted rights. Eligible recipients receive the rights and assume the duties of the enclosed GPL version 3 as incorporated and qualified by the accompanying RS edition. The same conditions govern every transfer. The enclosed text supplies no separate standard GPL grant.
 
@@ -33,4 +33,4 @@ Anyone distributing a modification must meet the incorporated GPL source obligat
 
 Party exclusions conflict with [section 5 of the Open Source Definition](https://opensource.org/osd), so RS describes its terms as source-available. Incorporation alone does not guarantee compatibility. GPL and AGPL sections 7 and 10 address removal of further restrictions and automatic licensing. [Section 3 of RS](TERMS.md) defines what is incorporated.
 
-The [Organization for Ethical Source](https://ethicalsource.dev/) promotes ethical responsibility in technology communities. The [Hippocratic License 3](https://firstdonoharm.dev/) already offers human rights protections and optional modules. The [Anti-996 License](https://github.com/kattgu7/Anti-996-License) puts labor conditions into a software license. RS specifies **who may impose restrictions, when decisions expire automatically and how permissions for past releases can be restored**. See the [review process](REVIEW.md).
+The [Organization for Ethical Source](https://ethicalsource.dev/) promotes ethical responsibility in technology communities. The [Hippocratic License 3](https://firstdonoharm.dev/) already offers human rights protections and optional modules. The [Anti-996 License](https://github.com/kattgu7/Anti-996-License) puts labor conditions into a software license.

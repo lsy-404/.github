@@ -21,7 +21,7 @@
 
 ## 采用与转交
 
-以 **GPL-3.0 under Responsible Source** 为例。按[授权条款第 1 条](TERMS.md)将完整名称、自定义标识和[双语禁止条款](EXCLUSIONS.md)置于 `LICENSE` 开头，随后列明适用范围、授权依据和排除决定的生效状态。
+以 **GPL-3.0 under Responsible Source** 为例。按[授权条款第 1 条](TERMS.md)将完整名称、自定义标识和[双语禁止条款](EXCLUSIONS.md)置于 `LICENSE` 开头，随后列明适用范围和授权依据。
 
 > 授权人保留未授予的权利。符合随附 RS 条款的接收者，依该版 RS 取得所附 GPL 第 3 版经限定引用的权利，并承担相应义务。每次转交均适用同一条件。随附原文不另行授予标准 GPL 许可。
 
@@ -33,4 +33,4 @@
 
 主体排除与 [OSI 开源定义第 5 条](https://opensource.org/osd)冲突，因此 RS 采用「源码可用」这一表述。引用原文不保证许可兼容。GPL 和 AGPL 第 7、10 条涉及附加限制的移除与自动授权，RS 的引用范围见[授权条款第 3 条](TERMS.md)。
 
-[Organization for Ethical Source](https://ethicalsource.dev/) 推动技术社区讨论伦理责任。[Hippocratic License 3](https://firstdonoharm.dev/) 已提供人权保护和可选模块，[Anti-996 License](https://github.com/kattgu7/Anti-996-License) 将劳动保障写入许可。RS 进一步规定了**谁有权限制别人、决定何时自动失效、怎样恢复已发布版本的授权**。详见[复核程序](REVIEW.md)。
+[Organization for Ethical Source](https://ethicalsource.dev/) 推动技术社区讨论伦理责任。[Hippocratic License 3](https://firstdonoharm.dev/) 已提供人权保护和可选模块，[Anti-996 License](https://github.com/kattgu7/Anti-996-License) 将劳动保障写入许可。
