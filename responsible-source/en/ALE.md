@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [中文](../zh/ALE.md) · [Review and appeals](REVIEW.md)
 
-**Draft. Applies only to Network and Distribution.** ALE stands for Anti-Labor Exploitation. This module defines its own conditions and remedies. Other editions of ALE are not incorporated automatically.
+**Draft. Applies only to RS grants incorporating AGPL-3.0 or GPL-3.0.** ALE stands for Anti-Labor Exploitation. This module defines its own conditions and remedies. Other editions of ALE are not incorporated automatically.
 
 ## 1. Covered relationships
 

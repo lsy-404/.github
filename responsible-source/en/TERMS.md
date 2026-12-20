@@ -1,53 +1,73 @@
-# Responsible Source · License terms
+# Responsible Source · Conditional grant
 
-[Home](../README.md) · [中文](../zh/TERMS.md) · [Effective record](../RECORD.md)
+[Home](../README.md) · [中文](../zh/TERMS.md) · [Reference texts](../reference/README.md)
 
-**Discussion draft. No rights are granted yet.** The following rules describe how a published edition would operate. Section numbers match across languages. If interpretations differ, the English text controls and a translation correction must be recorded publicly.
+**Inactive discussion draft.** These terms describe a future adoption. Section numbers correspond across languages. If meanings diverge, the English terms control and the translation must be corrected publicly.
 
-## 1. Adoption and editions
+## 1. Scope and adoption
 
-A licensor is a rightsholder with authority to grant these rights who expressly adopts a profile. The “work” consists only of the material identified in the adoption notice. “You” means the individual or entity exercising permission. Adoption requires an effective edition of this framework and a work that meets the [eligibility criteria](FRAMEWORK.md). Each release must include a license file with the following information.
+Each licensor grants rights only in the work and release identified in the adoption notice and only to the extent authorized. All ungranted rights are reserved. Receipt of a reference text, browsing a page, possession of a copy or common account ownership creates no RS grant without an adoption notice.
 
-- The licensor, work, release, covered paths, third-party exceptions and original notices.
-- The full profile name, release date and permanent commit link to the framework edition.
-- The applicable common terms, profile, review process, modules and the identifiers and full texts of decisions in force for that release. State “none” if there are no decisions.
+After [checking eligibility](FRAMEWORK.md), supply the following materials in order in one `LICENSE` file for each release.
 
-An incomplete notice creates no new grant under this framework. A project name, account default or link cannot substitute for explicit adoption. The manifesto, selection examples and pending cases create no obligations.
+1. The full grant name and a custom source-available license identifier, immediately followed by the bilingual prohibition in [section 1 of Party Exclusions](EXCLUSIONS.md). Include that section only once.
+2. The licensor, copyright notices, work, release and date, covered paths, exceptions and third-party notices. Identify the RS edition and permanent commit link, one selected base text, applicable modules and the exclusion decisions adopted for this release with their scope and dates. State “no active decisions” when none are in force.
+3. These terms, the [review process](REVIEW.md), the rest of [Party Exclusions](EXCLUSIONS.md), [labor protections](ALE.md) where applicable and the complete adopted decisions, in both languages. Append the complete selected English original under “Reference text, no separate grant.”
 
-The [main branch](https://github.com/lsy-404/.github/tree/main/responsible-source) publishes policy changes as they occur. New releases use the latest formal edition effective in the [record](../RECORD.md) at release time and include its text. Drafts and future changes do not apply. Copies and modifications retain the edition received. New restrictions reach only later releases whose licensors can and do expressly adopt them. If a new release contains code that must keep its original terms, the publisher must obtain permission to change them or retain the earlier edition. Existing rights continue subject to the breach provisions originally accepted. Section 6 allows later relief.
+An incomplete adoption notice creates no new RS grant. Section 4 addresses a distributor’s omission. Supply actual attribution separately and leave placeholders in the original intact. The manifesto and examples create no duties.
 
-## 2. Common grant
+## 2. Basis of permission and eligibility
 
-Subject to this edition, the licensor gives you a worldwide, royalty-free, nonexclusive license for the duration of the relevant rights to run, study, copy, modify, display, host, distribute and sell the work and modified versions. Profit, paid hosting and competition with the licensor are permitted. You need not disclose private changes that do not trigger section 3.
+**Under RS, each licensor directly grants each eligible recipient the rights incorporated in section 3.** The grant is worldwide, royalty-free and nonexclusive for the duration of the relevant rights. It cannot be withdrawn unilaterally while its conditions are met. The selected text supplies the specific rights, means of exercise, duties, disclaimers and liability limits, as expressly qualified here. No separate standard license is offered for exercise apart from RS.
 
-When distributing the work or a substantial portion, preserve copyright, license, attribution and disclaimer notices. Include the texts required by section 1. Identify changes and their dates in modified files or an accompanying change log. Compliant recipients receive the same rights directly from the licensor. Do not imply endorsement. No trademark rights are granted. Third-party terms remain intact.
+Eligibility is assessed independently for each party, work, activity and time. Party exclusions govern every grant. Grants incorporating GPL or AGPL also require compliance with the labor terms. Exclusions reach only the expressly stated scope. A labor case limits permission only after suspension under its own procedure. Eligible commercial use is permitted.
 
-## 3. Network and Distribution
+Acts requiring no permission from the rightsholder remain unaffected. Exercise of rights controlled by the grant is conditional on its terms. Downloading or reading alone does not establish assent to separate contractual duties. Cooperation, production of evidence or other obligations requiring a separate promise require express agreement. Failure to perform those duties alone does not establish infringement.
 
-Under both profiles, distribute the covered work and its modified versions as a whole under the same profile and edition you received. Do not limit recipients’ rights under these terms. Independent works remain separate when merely distributed together.
+## 3. Incorporation and priority
 
-When distributing binaries or other non-source copies, supply recipients with corresponding source at the same time and at no extra charge, either alongside the copy or by a working direct download. Corresponding source means the preferred form for modifying that version, including scripts and interface definitions needed to build, install and run it. General tools, system libraries, secrets and user data are excluded. Maintain download access at least as long as you offer the corresponding copies.
+The adoption notice identifies the work, release and single reference text. Sections 2 and 4–6 of RS govern recipients, transfer, suspension and restoration. Applicable modules govern their own proceedings and cannot expand the reference grant or scope of adoption. The following schedule specifies what is incorporated. RS controls only to the extent of conflict. Other incorporated conditions remain in effect. Within incorporated provisions, “this License” means the applicable RS conditional grant.
 
-**Network alone** adds a further duty. If you modify the work and let users interact with that version over a network, prominently offer each such user free access to the corresponding source of the running version throughout operation. A web interface may link to source. An API-only service may put the download location in its API documentation. Running a service alone does not trigger this duty under Distribution.
+### GPL-3.0 or AGPL-3.0
 
-## 4. Component and Minimal
+Select exactly one of [GPL version 3](../reference/GPL-3.0-only.txt) and [AGPL version 3](../reference/AGPL-3.0-only.txt). No automatic upgrades apply.
 
-Both profiles allow inclusion in proprietary products, separate licensing of your additions and sublicensing of the included work subject to its notices and applicable restrictions. Neither requires source disclosure.
+| Original sections | Effect under RS |
+| --- | --- |
+| 0–1, 3–6 | Incorporate definitions, anti-circumvention protections, distribution of verbatim and modified copies, interface notices, corresponding source, installation information and the boundary for aggregates. Section 5 requires the covered work as a whole to carry this same RS edition and reference text. |
+| 2, 9 | Incorporate permissions and conditions for running, making copies, modification, work on behalf of others and propagation. Language about possession, receipt or running does not separately license an ineligible party. Statutory freedoms remain intact. |
+| 7, 10 | RS section 4 supplies direct downstream grants, including in entity transactions. The provisions on removing or prohibiting further restrictions supply no right under this grant to remove RS or obtain a separate standard license. Distributors still may not impose further restrictions of their own. |
+| 8 | Incorporate termination, provisional and permanent reinstatement and downstream protection for breaches of incorporated propagation or modification conditions. RS sections 5 and 6 govern RS-specific eligibility, remedies and deadlines. |
+| 11–12 | Incorporate grants of contributors’ essential patent claims, patent arrangements and pass-through conditions, and the duty to refrain from distribution when obligations cannot be satisfied together. The scope limits in RS section 4 apply. |
+| 13 | For AGPL, incorporate the first paragraph. A modified version must prominently offer all remote network users interacting with it free access to corresponding source. Public source availability supplies no separate permission. Neither text’s special permission to combine with the other is incorporated. |
+| 14–17 | Exclude the version selection mechanism in section 14. Incorporate warranty disclaimers, liability limits and interpretation in sections 15–17. |
 
-**Component alone** includes an express patent grant. Each contributor adopting these terms grants a worldwide, royalty-free, nonexclusive patent license to make, have made, use, offer for sale, sell, import and transfer the work. It covers only claims the contributor can license that are necessarily practiced by the contribution alone or in combination with the work as submitted. If you bring a patent suit alleging infringement by the work or a contribution in it, your patent license under this section for that work ends on the filing date.
+### Apache-2.0
 
-## 5. Applicable restrictions and breach
+Incorporate [Apache 2.0](../reference/Apache-2.0.txt) sections 1–4 and 6–9, including copyright and patent grants, termination on patent litigation, change notices, applicable NOTICE duties, trademark limits, disclaimers, liability limits and conditions on accepting liability. Sublicensing and separate terms under original sections 2 and 4 are subject to RS section 4. Original section 5 does not establish a contributor’s consent to RS. Obtain express authority covering the necessary rights.
 
-All profiles incorporate [party exclusions](EXCLUSIONS.md). Network and Distribution also incorporate [labor protections](ALE.md). Individual determinations require the [review process](REVIEW.md). A register update cannot expand restrictions on a release already distributed.
+### MIT
 
-For missing notices, source or other general failures, the licensor must give written notice identifying the facts and remedy. If uncured 30 calendar days after receipt, the affected permissions for that work are suspended until correction, when they resume automatically. Labor cases follow their specific procedure. A cure period cannot confer permission that an excluded party never received. Compliant downstream recipients retain their independent grants.
+Incorporate the permission paragraph, copyright and permission notice condition, full disclaimer and liability limits of [MIT](../reference/MIT.txt). RS sections 2 and 4 govern recipients and sublicensing under that paragraph. RS adds no express patent grant to this combination.
 
-## 6. Restoration and exceptions
+## 4. Every downstream transfer
 
-By adopting these terms the licensor also makes a conditional supplemental grant. When an exclusion recorded with a release expires, is withdrawn or is corrected as inapplicable, the affected party automatically obtains permission under the remaining terms of that edition from that moment. No new download or release is needed. Suspension during review gives equivalent temporary permission only while the suspension lasts. Other independent restrictions continue to apply.
+At each distribution, sublicense, onward grant or entity transaction, each adopting rightsholder directly grants eligible recipients the same rights under the same RS edition for the material that rightsholder controls. Eligibility never passes from one party to another. Intermediaries, split files, relabeling, removal of terms and intervening licenses cannot expand those rights.
 
-The licensor must link this supplemental grant in the public record and identify affected releases. A delay in recording relief cannot delay automatic restoration. Relief does not authorize past conduct retroactively. A new listing cannot revoke permanently restored permissions.
+Pass the complete section 1 file and existing notices with each copy of covered material. Make them available before recipients exercise licensed rights. Do not knowingly deliver material specifically to an excluded party for a restricted activity. Ordinary public distribution and required source offers entail no duty to screen every visitor. Omitted or altered terms never broaden the grant. The distributor must supply a corrected copy. Eligible recipients may rely on the original release’s complete file to establish their rights.
 
-## 7. Reserved rights and liability
+Covered modifications under the GPL or AGPL combination must retain that combination as a whole. MIT and Apache combinations allow separate terms for your own additions while preserving RS on the original material. Separate third-party material retains its own terms. Only contributors who control the relevant patent rights and have agreed to the grant confer them, subject to the incorporated claim limits and termination rules. Never presume another rightsholder’s consent. If obligations cannot be satisfied together, this grant does not permit distribution of the conflicting material.
 
-These terms leave intact rights exercisable without permission. Rightsholders reserve all ungranted rights. To the extent permitted by law, the work is supplied as is, without warranties of merchantability, fitness for purpose or noninfringement. Licensors and contributors disclaim liability for losses from use or inability to use the work. If a clause cannot be enforced, independent provisions remain effective.
+## 5. Breach and review
+
+Exclusions operate within the scope and duration recorded with the release. Labor cases follow their own notice, 30-day cure and independent review process. A report or undecided new proposal alone cannot suspend rights. The review process governs interim relief on appeal.
+
+For breaches of incorporated provisions, apply the termination and restoration rules expressly incorporated by section 3. For failures to pass on RS documents or other grant conditions with no specific remedy, the licensor must give written notice of the facts and remedy. If uncured 30 calendar days after receipt, the affected permissions are suspended until correction, when they resume automatically. A cure period supplies no previously ungranted rights. A distributor’s loss of permission does not affect independently compliant downstream recipients.
+
+## 6. Editions and restoration
+
+The [main repository](https://github.com/lsy-404/.github/tree/main/responsible-source) publishes revisions as they occur. The [public record](../RECORD.md) sets effective times. New adoptions fix the then-effective RS edition, text and exclusion decisions. Copies and covered modifications retain the edition received. New restrictions reach only later releases whose licensors can and do expressly adopt them. Independent grants, prior releases and third-party rights remain unaffected.
+
+At adoption each licensor also makes a conditional supplemental grant. When an exclusion expires, is withdrawn or is corrected as inapplicable, the affected party automatically receives permission from that moment under the remaining terms of that edition. Suspension pending review supplies only equivalent temporary permission for that period. No new download is required. Delayed recording cannot delay restoration. Restoration does not authorize past conduct or displace other independent restrictions. Labor cases follow their own restoration rules.
+
+If a provision is unenforceable, independent provisions survive. This does not imply a separate grant under the enclosed standard license.

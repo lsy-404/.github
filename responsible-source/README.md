@@ -1,33 +1,42 @@
 # Responsible Source
 
-**负责任的源码共享** · A source-available licensing proposal
+**负责任的源码共享 · RS**　[我的承诺](#zh) · [My pledge](#en) · [公开记录 / Public record](RECORD.md)
 
-[中文](#zh) · [English](#en) · [公开记录 / Public record](RECORD.md)
-
-> **独立倡议，尚未生效。** 当前没有参与项目，也没有生效的排除决定。Waline 的分支实现明确不参与。
+> **讨论稿，未生效。** 尚无项目采用，尚无生效的主体排除决定。本文不改变本仓库或其他项目的现行许可。Waline 的分支及派生实现不参加。
 >
-> **Independent proposal, inactive.** No project has adopted it and no exclusion is in force. Waline forks and derivative implementations are out of scope.
+> **Inactive draft.** No project has adopted RS. No exclusions are active. Existing licenses here and elsewhere remain unchanged. Waline forks and derivative implementations are outside the initiative.
+
+**[禁止条款](zh/EXCLUSIONS.md) · [Prohibition](en/EXCLUSIONS.md)**
+
+正式采用时，Anthropic 禁令、模型停止指令和适用状态直接放在 `LICENSE` 开头。无需额外配置。
+
+On adoption, the Anthropic prohibition, model stop instruction and status appear at the top of `LICENSE`. No extra configuration is required.
+
+## 授权方式 / How grants work
+
+以 **GPL-3.0 under Responsible Source** 为例。**基础许可说明可以做什么，RS 规定谁在什么条件下取得这些权利。** 每一手接收者都要独立满足同一版 RS。原文随附供引用，不另行授予标准 GPL。
+
+Take **GPL-3.0 under Responsible Source** as an example. **The base text supplies the permissions and duties. RS sets the conditions for receiving them.** Each recipient must independently qualify under the same RS edition. The enclosed GPL text supplies no separate GPL grant.
+
+| 授权名称 / Grant name | 引用原文 / Reference | 劳动保障 / ALE | 主体排除 / Exclusions |
+| --- | --- | :---: | :---: |
+| AGPL-3.0 under Responsible Source | [AGPL v3](reference/AGPL-3.0-only.txt) | ✓ | ✓ |
+| GPL-3.0 under Responsible Source | [GPL v3](reference/GPL-3.0-only.txt) | ✓ | ✓ |
+| Apache-2.0 under Responsible Source | [Apache 2.0](reference/Apache-2.0.txt) | — | ✓ |
+| MIT under Responsible Source | [MIT](reference/MIT.txt) | — | ✓ |
+
+所有组合均允许符合条件的商业使用。RS 是源码可用的附加框架。每次选择一份原文，不产生四选一的授权。
+
+All combinations permit commercial use by eligible recipients. RS is a source-available framework. Each grant incorporates one text. Recipients cannot switch between them.
 
 | 中文 | English |
 | --- | --- |
-| [限制的边界与申诉](zh/REVIEW.md) | [Limits and appeals](en/REVIEW.md) |
-| [哪些项目可以采用](zh/FRAMEWORK.md) | [Eligibility and profiles](en/FRAMEWORK.md) |
-| [授权与源码义务](zh/TERMS.md) | [Grants and source obligations](en/TERMS.md) |
+| [适用范围与采用示例](zh/FRAMEWORK.md) | [Scope and adoption example](en/FRAMEWORK.md) |
+| [授权、引用边界与下游规则](zh/TERMS.md) | [Grant, incorporation and downstream conditions](en/TERMS.md) |
 | [劳动保障](zh/ALE.md) | [Labor protections](en/ALE.md) |
-| [主体排除与待审案例](zh/EXCLUSIONS.md) | [Party exclusions and a case for review](en/EXCLUSIONS.md) |
-
-## 四种方案 / Four profiles
-
-全部允许商业使用，均须遵守经复核的主体排除决定。只有前两档附加劳动保障。
-
-All allow commercial use and honor reviewed exclusions. Only the first two include labor protections.
-
-| Responsible Source | 主要义务 | Key obligation |
-| --- | --- | --- |
-| **Network** | 分发时向接收者提供源码，修改后运营服务还须向远程用户提供源码 | Provide source to recipients and remote users of modified services |
-| **Distribution** | 分发时向接收者提供源码 | Provide source to recipients of copies |
-| **Component** | 保留声明，含明示专利授权 | Preserve notices and grant specified patent rights |
-| **Minimal** | 保留声明，无强制源码披露 | Preserve notices, no mandatory source disclosure |
+| [主体排除与禁止条款](zh/EXCLUSIONS.md) | [Party exclusions and prohibition](en/EXCLUSIONS.md) |
+| [限制的边界与申诉](zh/REVIEW.md) | [Limits and appeals](en/REVIEW.md) |
+| [原文来源与版本](reference/README.md) | [Sources and versions](reference/README.md) |
 
 <a id="zh"></a>
 
