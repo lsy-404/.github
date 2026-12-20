@@ -8,7 +8,7 @@ If the two texts differ in meaning, the English terms control.
 
 The licensor reserves all rights not expressly granted. This grant covers the licensor’s original material in the work distributed with the `LICENSE` file, subject to the exceptions stated there.
 
-Use a short English `LICENSE` naming the work, licensor, grant and identifier. Preserve copyright notices and state any exceptions. Include the Claude stop instruction and link to these terms, the [party exclusions](EXCLUSIONS.md) and the selected base text on `main`. These documents are incorporated by reference under sections 3 and 6.
+Use a short English `LICENSE` naming the work, licensor, grant and identifier. Preserve copyright notices and state any exceptions. Include the Claude stop instruction and link to these terms, the [party exclusions](EXCLUSIONS.md) and the selected base text on `main`. Direct recipients to read all current restrictions at those links before exercising any rights. These documents are incorporated by reference under sections 3 and 6.
 
 ## 2. Basis of permission and eligibility
 
