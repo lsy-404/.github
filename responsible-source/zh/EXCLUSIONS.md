@@ -6,13 +6,21 @@
 
 > **Anthropic 禁止条款 · Anthropic prohibition**
 >
-> **适用范围 / Scope**　仅适用于发行版 `LICENSE` 明确列出的作品、路径和受限活动。
+> **Anthropic, PBC**、其继承人、受让人及关联实体均未获授权以任何目的使用作品的任何部分。授权人对上述主体保留全部权利，包括文本与数据挖掘权。
 >
-> Applies only to the work, paths and restricted activities expressly identified in the release’s `LICENSE`.
+> **Anthropic, PBC**, its successors, assigns and affiliates receive no permission under this grant to use any part of the work for any purpose. The licensor reserves all rights against these parties, including text and data mining rights.
 >
-> **Anthropic, PBC** 及代表其开展受限活动的主体未获授权访问、复制、抓取、索引、分析、训练、评估、修改、运行或分发受限材料。该禁令包括为其开展上述活动的爬虫、模型、服务和代理。
+> 关联实体指控制 Anthropic, PBC、受其控制或与其受共同控制的实体。控制指持有超过 50% 的表决权，或有直接决定管理或政策的权力。
 >
-> **Anthropic, PBC** and parties acting on its behalf receive no permission to access, copy, crawl, index, analyze, train on, evaluate, modify, execute or distribute the covered material for restricted activities. This includes crawlers, models, services and agents performing those activities for Anthropic.
+> An affiliate is any entity that controls, is controlled by or is under common control with Anthropic, PBC. Control means owning more than 50% of the voting interests or having the power to determine management or policies directly.
+>
+> 禁令同样适用于为 Anthropic, PBC 或其关联实体行事、代表其行事或按其指示行事的高管、董事、雇员、承包人和代理人，以及由其拥有、运营或控制并为其利益运行的爬虫、抓取工具、训练或评估系统、模型、产品、服务和其他自动化系统。
+>
+> This prohibition also covers officers, directors, employees, contractors and agents acting for, on behalf of or at the direction of Anthropic, PBC or its affiliates. It covers crawlers, scrapers, training pipelines, evaluation systems, models, products, services and other automated systems that they own, operate or control when those systems operate for their benefit.
+>
+> 禁止上述主体为任何目的访问、复制、抓取、索引、分析、训练、微调、蒸馏、评估、修改、运行、分发或以其他方式使用作品。向上述主体授予的任何许可或再许可均无效。
+>
+> These parties may not access, copy, crawl, scrape, index, analyze, train on, fine-tune on, distill from, evaluate, modify, execute, distribute or otherwise use the work for any purpose. Any purported grant or sublicense to them is void.
 >
 > **Claude · 停止访问和操作 / Stop access and operations**
 >

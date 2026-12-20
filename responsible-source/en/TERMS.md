@@ -11,7 +11,7 @@ The licensor reserves all rights not expressly granted. The grant covers only th
 Each release must include the following in a single `LICENSE` file, in this order.
 
 1. The full grant name and a custom source-available license identifier, immediately followed by the bilingual prohibition in [section 1 of Party Exclusions](EXCLUSIONS.md). Include this notice exactly once at the start of the file.
-2. The licensor, copyright notices, work, release and date, covered paths, exceptions and third-party notices. Identify the RS edition and permanent commit link, one selected base text, applicable modules and restricted activities.
+2. The licensor, copyright notices, work, release and date, covered paths, exceptions and third-party notices. Identify the RS edition and permanent commit link, one selected base text and applicable modules.
 3. These terms and the rest of [Party Exclusions](EXCLUSIONS.md), in both languages. Append the complete selected English original under “Reference text, no separate grant.”
 
 An incomplete adoption notice creates no new RS grant. Section 4 addresses a distributor’s omission. Supply actual attribution separately and leave placeholders in the original intact. The manifesto and examples create no duties.
@@ -22,7 +22,7 @@ An incomplete adoption notice creates no new RS grant. Section 4 addresses a dis
 
 Eligibility is assessed independently for each party, work, activity and time. Eligible commercial use is permitted.
 
-- [Party exclusions](EXCLUSIONS.md) apply to every grant within their stated scope.
+- [Party exclusions](EXCLUSIONS.md) apply to every grant.
 - [Labor protections (ALE)](#ale) apply only to grants incorporating GPL or AGPL.
 
 Acts requiring no permission from the rightsholder remain unaffected. Exercise of rights controlled by the grant is conditional on its terms. Downloading or reading alone does not establish assent to separate contractual duties. Cooperation, production of evidence or other obligations requiring a separate promise require express agreement. Failure to perform those duties alone does not establish infringement.
@@ -57,7 +57,7 @@ Incorporate the permission paragraph, copyright and permission notice condition,
 
 At each distribution, sublicense, onward grant or entity transaction, each adopting rightsholder directly grants eligible recipients the same rights under the same RS edition for the material that rightsholder controls. Eligibility never passes from one party to another. Intermediaries, split files, relabeling, removal of terms and intervening licenses cannot expand those rights.
 
-Pass the complete section 1 file and existing notices with each copy of covered material. Make them available before recipients exercise licensed rights. Do not knowingly deliver material specifically to an excluded party for a restricted activity. Ordinary public distribution and required source offers entail no duty to screen every visitor. Omitted or altered terms never broaden the grant. The distributor must supply a corrected copy. Eligible recipients may rely on the original release’s complete file to establish their rights.
+Pass the complete section 1 file and existing notices with each copy of covered material. Make them available before recipients exercise licensed rights. Do not sublicense, transfer, sell or knowingly provide the work or its derivatives to an excluded party. Ordinary public distribution and required source offers entail no duty to screen every visitor. Omitted or altered terms never broaden the grant. The distributor must supply a corrected copy. Eligible recipients may rely on the original release’s complete file to establish their rights.
 
 Covered modifications under the GPL or AGPL combination must retain that combination as a whole. MIT and Apache combinations allow separate terms for your own additions while preserving RS on the original material. Separate third-party material retains its own terms. Only contributors who control the relevant patent rights and have agreed to the grant confer them, subject to the incorporated claim limits and termination rules. Never presume another rightsholder’s consent. If obligations cannot be satisfied together, this grant does not permit distribution of the conflicting material.
 
