@@ -17,7 +17,7 @@ Before adoption, check the rights in third-party code, assets and contributions,
 | [Apache-2.0](../reference/Apache-2.0.txt) | SDKs, frameworks and components | Express patent grant, change marking and applicable NOTICE duties |
 | [MIT](../reference/MIT.txt) | Utilities, examples and standalone components | Retention of copyright and permission notices on copying |
 
-[Party exclusions](EXCLUSIONS.md) apply throughout. AGPL and GPL also carry [labor protections](ALE.md). Charging fees, commercial use and competition are allowed. The [terms](TERMS.md) and the text they incorporate define the full scope.
+[Party exclusions](EXCLUSIONS.md) apply throughout. AGPL and GPL also carry [ALE 1.0](ALE.md). Charging fees, commercial use and competition are allowed. The [terms](TERMS.md) and the text they incorporate define the full scope.
 
 ## Adoption and distribution
 

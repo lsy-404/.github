@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [中文](../zh/REVIEW.md) · [Public record](../RECORD.md)
 
-The proposer bears the burden of proof. Explain what happened, why a restriction is necessary, how far it reaches and what will end it. A decision takes effect only after independent review and publication of its reasons and expiry date.
+This process applies only to party exclusions. The proposer bears the burden of proof. Explain what happened, why a restriction is necessary, how far it reaches and what will end it. A decision takes effect only after independent review and publication of its reasons and expiry date.
 
 ## 1. Decision makers
 
@@ -20,7 +20,7 @@ Evidence must include a verifiable public policy, statement or other public docu
 
 1. The steward publishes the proposal and notifies the affected party through a verifiable channel. Record the date and method. If direct contact fails, document the attempt and give public notice. Allow at least 30 calendar days to respond, starting the day after notice. Silence is no admission.
 2. The reviewer assesses the facts, applicable clauses, contrary evidence, necessity and narrower alternatives. The steward publishes reasons for accepting or rejecting the proposal. Both must agree to impose a restriction.
-3. Enter each approved decision in the [public record](../RECORD.md) with the party, covered works, restricted conduct, evidence links, response summary, review, signatories, effective and expiry times in UTC, remedy criteria and appeal route. An incomplete entry has no effect. Labor cases also require the cure period in the [labor terms](ALE.md).
+3. Enter each approved decision in the [public record](../RECORD.md) with the party, covered works, restricted conduct, evidence links, response summary, review, signatories, effective and expiry times in UTC, remedy criteria and appeal route. An incomplete entry has no effect.
 4. Each decision lasts at most 180 days. Expiry is automatic. Renewal requires the full procedure and evidence of new or continuing conduct. A proposal to renew does not extend the original term.
 
 ## 4. Appeals and restoration

@@ -12,7 +12,7 @@ After [checking eligibility](FRAMEWORK.md), supply the following materials in or
 
 1. The full grant name and a custom source-available license identifier, immediately followed by the bilingual prohibition in [section 1 of Party Exclusions](EXCLUSIONS.md). Include this notice exactly once at the start of the file, even when no decision is active.
 2. The licensor, copyright notices, work, release and date, covered paths, exceptions and third-party notices. Identify the RS edition and permanent commit link, one selected base text, applicable modules and the exclusion decisions adopted for this release with their scope and dates. State “no active decisions” when none are in force.
-3. These terms, the [review process](REVIEW.md), the rest of [Party Exclusions](EXCLUSIONS.md), [labor protections](ALE.md) where applicable and the complete adopted decisions, in both languages. Append the complete selected English original under “Reference text, no separate grant.”
+3. These terms, the [review process](REVIEW.md), the rest of [Party Exclusions](EXCLUSIONS.md) and the complete adopted decisions, in both languages. For GPL or AGPL, include the full, unmodified [ALE 1.0](ALE.md) and its copyright notice. Append the complete selected English original under “Reference text, no separate grant.”
 
 An incomplete adoption notice creates no new RS grant. Section 4 addresses a distributor’s omission. Supply actual attribution separately and leave placeholders in the original intact. The manifesto and examples create no duties.
 
@@ -20,13 +20,13 @@ An incomplete adoption notice creates no new RS grant. Section 4 addresses a dis
 
 **Under RS, each licensor directly grants each eligible recipient the rights incorporated in section 3.** The grant is worldwide, royalty-free and nonexclusive for the duration of the relevant rights. It cannot be withdrawn unilaterally while its conditions are met. The selected text supplies the specific rights, means of exercise, duties, disclaimers and liability limits, as expressly qualified here. No separate standard license is offered for exercise apart from RS.
 
-Eligibility is assessed independently for each party, work, activity and time. Party exclusions govern every grant. Grants incorporating GPL or AGPL also require compliance with the labor terms. Exclusions reach only the expressly stated scope. A labor case limits permission only after suspension under its own procedure. Eligible commercial use is permitted.
+Eligibility is assessed independently for each party, work, activity and time. Party exclusions govern every grant. Grants incorporating GPL or AGPL also require compliance with [ALE 1.0](ALE.md) in full. Exclusions reach only the expressly stated scope. Eligible commercial use is permitted.
 
 Acts requiring no permission from the rightsholder remain unaffected. Exercise of rights controlled by the grant is conditional on its terms. Downloading or reading alone does not establish assent to separate contractual duties. Cooperation, production of evidence or other obligations requiring a separate promise require express agreement. Failure to perform those duties alone does not establish infringement.
 
 ## 3. Incorporation and priority
 
-The adoption notice identifies the work, release and single reference text. Sections 2 and 4–6 of RS govern recipients, transfer, suspension and restoration. Applicable modules govern their own proceedings and cannot expand the reference grant or scope of adoption. The following schedule specifies what is incorporated. RS controls only to the extent of conflict. Other incorporated conditions remain in effect. Within incorporated provisions, “this License” means the applicable RS conditional grant.
+The adoption notice identifies the work, release and single reference text. Sections 2 and 4–6 of RS govern recipients, transfer, suspension and restoration. Applicable modules govern their own proceedings and cannot expand the reference grant or scope of adoption. The following schedule specifies what is incorporated. Where ALE 1.0 applies, its section 6 governs conflicts. RS takes priority over the base text only to the extent of a conflict. Other incorporated conditions remain in effect. Within incorporated provisions, “this License” means the applicable RS conditional grant.
 
 ### GPL-3.0 or AGPL-3.0
 
@@ -60,7 +60,7 @@ Covered modifications under the GPL or AGPL combination must retain that combina
 
 ## 5. Breach and review
 
-Exclusions operate within the scope and duration recorded with the release. Labor cases follow their own notice, 30-day cure and independent review process. A report or undecided new proposal alone cannot suspend rights. The review process governs interim relief on appeal.
+Exclusions operate within the scope and duration recorded with the release. A report or undecided new proposal alone cannot suspend rights. The review process governs interim relief on appeal.
 
 For breaches of incorporated provisions, apply the termination and restoration rules expressly incorporated by section 3. For failures to pass on RS documents or other grant conditions with no specific remedy, the licensor must give written notice of the facts and remedy. If uncured 30 calendar days after receipt, the affected permissions are suspended until correction, when they resume automatically. A cure period supplies no previously ungranted rights. A distributor’s loss of permission does not affect independently compliant downstream recipients.
 
@@ -68,6 +68,6 @@ For breaches of incorporated provisions, apply the termination and restoration r
 
 The [main repository](https://github.com/lsy-404/.github/tree/main/responsible-source) publishes revisions as they occur. The [public record](../RECORD.md) sets effective times. New adoptions fix the then-effective RS edition, text and exclusion decisions. Copies and covered modifications retain the edition received. New restrictions reach only later releases whose licensors can and do expressly adopt them. Independent grants, prior releases and third-party rights remain unaffected.
 
-At adoption each licensor also makes a conditional supplemental grant. When an exclusion expires, is withdrawn or is corrected as inapplicable, the affected party automatically receives permission from that moment under the remaining terms of that edition. Suspension pending review supplies only equivalent temporary permission for that period. No new download is required. Delayed recording cannot delay restoration. Restoration does not authorize past conduct or displace other independent restrictions. Labor cases follow their own restoration rules.
+At adoption each licensor also makes a conditional supplemental grant. When an exclusion expires, is withdrawn or is corrected as inapplicable, the affected party automatically receives permission from that moment under the remaining terms of that edition. Suspension pending review supplies only equivalent temporary permission for that period. No new download is required. Delayed recording cannot delay restoration. Restoration does not authorize past conduct or displace other independent restrictions. Section 5 of ALE 1.0 governs violations of that license and reauthorization.
 
 If a provision is unenforceable, independent provisions survive. This does not imply a separate grant under the enclosed standard license.

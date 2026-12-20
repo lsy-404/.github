@@ -17,7 +17,7 @@
 | [Apache-2.0](../reference/Apache-2.0.txt) | SDK、框架和组件 | 明示专利授权、变更标记及适用的 NOTICE 义务 |
 | [MIT](../reference/MIT.txt) | 小型工具、示例、独立组件 | 复制时保留版权和许可声明 |
 
-全部组合适用[主体排除](EXCLUSIONS.md)。AGPL 和 GPL 另适用[劳动保障](ALE.md)。允许收费、商用和竞争。完整边界以[授权条款](TERMS.md)和其中引用的原文为准。
+全部组合适用[主体排除](EXCLUSIONS.md)。AGPL 和 GPL 另适用[ALE 1.0](ALE.md)。允许收费、商用和竞争。完整边界以[授权条款](TERMS.md)和其中引用的原文为准。
 
 ## 采用与转交
 
