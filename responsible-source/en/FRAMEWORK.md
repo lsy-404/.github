@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [中文](../zh/FRAMEWORK.md) · [Terms](TERMS.md)
 
-Responsible Source (RS) applies to the work, release and paths identified in the release’s `LICENSE`.
+Responsible Source (RS) applies to the work distributed with the `LICENSE` file, subject to the exceptions listed there.
 
 **Upstream terms take precedence.** Forks, ports and derivatives fall outside RS when upstream terms bar relicensing the whole project. Independently authored components may be assessed separately.
 
@@ -21,4 +21,4 @@ Responsible Source (RS) applies to the work, release and paths identified in the
 
 For **GPL-3.0 under Responsible Source**, the machine-readable identifier is `LicenseRef-GPL-3.0-under-RS`.
 
-Prepare the `LICENSE` file under [section 1](TERMS.md). When distributing a modified version, include the complete license file and provide corresponding source as required by the incorporated GPL provisions.
+Prepare a short English `LICENSE` with links to `main` under [section 1](TERMS.md). When distributing a modified version, include the complete license file and provide corresponding source as required by the incorporated GPL provisions.

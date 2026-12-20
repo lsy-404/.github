@@ -2,7 +2,7 @@
 
 [首页](../README.md) · [English](../en/FRAMEWORK.md) · [授权条款](TERMS.md)
 
-Responsible Source（RS）适用于发行版 `LICENSE` 中列明的作品、版本和路径。
+Responsible Source（RS）适用于随 `LICENSE` 分发的作品，列明的例外除外。
 
 **上游许可优先。** 上游许可不允许整个项目另选许可时，相关分支、移植和派生实现不适用 RS。独立原创组件可单独评估。
 
@@ -21,4 +21,4 @@ Responsible Source（RS）适用于发行版 `LICENSE` 中列明的作品、版�
 
 以 **GPL-3.0 under Responsible Source** 为例，机器可读标识为 `LicenseRef-GPL-3.0-under-RS`。
 
-按[授权条款第 1 条](TERMS.md)编写 `LICENSE`。分发修改版时，随附完整许可文件，并按 GPL 的要求提供相应源码。
+按[授权条款第 1 条](TERMS.md)编写英文简版 `LICENSE` 并引用 `main` 上的条款。分发修改版时，随附完整许可文件，并按 GPL 的要求提供相应源码。

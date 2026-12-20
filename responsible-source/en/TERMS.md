@@ -6,15 +6,9 @@ If the two texts differ in meaning, the English terms control.
 
 ## 1. Scope and adoption
 
-The licensor reserves all rights not expressly granted. The grant covers the work and release named in the adoption notice to the extent the licensor controls those rights.
+The licensor reserves all rights not expressly granted. This grant covers the licensor’s original material in the work distributed with the `LICENSE` file, subject to the exceptions stated there.
 
-Each release must include the following in its `LICENSE` file.
-
-1. Begin with the full grant name, custom identifier and [bilingual prohibition](EXCLUSIONS.md).
-2. Identify the licensor, copyright notices, work, release, date, paths, exceptions, third-party notices, RS edition and permanent commit link, selected base license and applicable modules in the adoption notice.
-3. Include these terms and the [rule on submitting covered material to models or agents](EXCLUSIONS.md) in both languages. Append the full English base text marked “Reference text, no separate grant.”
-
-An RS grant takes effect only with a complete adoption notice.
+Use a short English `LICENSE` naming the work, licensor, grant and identifier. Preserve copyright notices and state any exceptions. Include the Claude stop instruction and link to these terms, the [party exclusions](EXCLUSIONS.md) and the selected base text on `main`. These documents are incorporated by reference under sections 3 and 6.
 
 ## 2. Basis of permission and eligibility
 
@@ -37,7 +31,7 @@ Select exactly one of [GPL version 3](../reference/GPL-3.0-only.txt) and [AGPL v
 
 | Original sections | Effect under RS |
 | --- | --- |
-| 0–1, 3–6 | Incorporate definitions, anti-circumvention protections, distribution of verbatim and modified copies, interface notices, corresponding source, installation information and the boundary for aggregates. Section 5 requires the covered work as a whole to carry this same RS edition and reference text. |
+| 0–1, 3–6 | Incorporate definitions, anti-circumvention protections, distribution of verbatim and modified copies, interface notices, corresponding source, installation information and the boundary for aggregates. Section 5 requires the covered work as a whole to carry the same base text under RS as updated under section 6. |
 | 2, 9 | Incorporate permissions and conditions for running, making copies, modification, work on behalf of others and propagation. Language about possession, receipt or running does not separately license an ineligible party. Statutory freedoms remain intact. |
 | 7, 10 | RS section 4 supplies direct downstream grants, including in entity transactions. The provisions on removing or prohibiting further restrictions supply no right under this grant to remove RS or obtain a separate standard license. Distributors still may not impose further restrictions of their own. |
 | 8 | Incorporate termination, provisional and permanent reinstatement and downstream protection for breaches of incorporated propagation or modification conditions. |
@@ -55,7 +49,7 @@ Incorporate the permission paragraph, copyright and permission notice condition,
 
 ## 4. Every downstream transfer
 
-On each distribution, sublicense, onward grant or entity transaction, each licensor grants eligible recipients the same rights under the same RS edition for the material it controls. Each recipient must qualify independently. A transfer cannot expand the grant.
+On each distribution, sublicense, onward grant or entity transaction, each licensor grants eligible recipients the same rights under the current RS terms for the material it controls. Each recipient must qualify independently. A transfer cannot expand the grant.
 
 Include the complete `LICENSE` and existing notices with each copy. Supply any missing documents. Do not sublicense, transfer, sell or knowingly provide the work or its derivatives to an excluded party. Public distribution and source offers require no individual screening of visitors.
 
@@ -90,8 +84,6 @@ Labor provisions adapted from ALE 1.1 (Copyright © 2022–2025 wuyilingwei), ba
 
 The termination and restoration rules incorporated under section 3 apply to breaches of the corresponding base terms. A distributor’s loss of permission does not affect independently compliant downstream recipients.
 
-## 6. Editions
+## 6. Updates
 
-The [main repository](https://github.com/lsy-404/.github/tree/main/responsible-source) publishes revisions as they occur. Each release uses the RS edition and base text it includes. Copies and covered modifications retain the edition received. New restrictions reach only later releases whose licensors can and do expressly adopt them. Independent grants, prior releases and third-party rights remain unaffected.
-
-If a provision is unenforceable, the remaining independent provisions continue to apply.
+The current RS terms and party exclusions on the [main branch](https://github.com/lsy-404/.github/tree/main/responsible-source) apply automatically upon publication to every work, copy and covered modification that incorporates them by reference. The selected base license and its version remain unchanged.
