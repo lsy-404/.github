@@ -1,17 +1,8 @@
 # Responsible Source
 
-[中文](#zh) · [English](#en)
+## 我们是谁？ / Who are we?
 
-<a id="zh"></a>
-
-## 我们是谁？
-
-**一个名为人类的生物，一个名为人类的社会。**
-
-<a id="en"></a>
-
-## Who are we?
-
+**一个名为人类的生物，一个名为人类的社会。**<br>
 **A creature named human, a society named humanity.**
 
 ## 授权 / Licensing
