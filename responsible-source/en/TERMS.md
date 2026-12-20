@@ -6,30 +6,30 @@ If the two texts differ in meaning, the English terms control.
 
 ## 1. Scope and adoption
 
-The licensor reserves all rights not expressly granted. The grant covers only the works and releases named in the adoption notice and only to the extent the licensor controls the rights. Reading a page, obtaining a copy or receiving the base text cannot substitute for that notice. Other works under the same account require separate adoption.
+The licensor reserves all rights not expressly granted. The grant covers the work and release named in the adoption notice to the extent the licensor controls those rights.
 
-Each release must include the following in a single `LICENSE` file, in this order.
+Each release must include the following in its `LICENSE` file.
 
-1. The full grant name and a custom source-available license identifier, immediately followed by the bilingual prohibition in [section 1 of Party Exclusions](EXCLUSIONS.md). Include this notice exactly once at the start of the file.
-2. The licensor, copyright notices, work, release and date, covered paths, exceptions and third-party notices. Identify the RS edition and permanent commit link, one selected base text and applicable modules.
-3. These terms and the rest of [Party Exclusions](EXCLUSIONS.md), in both languages. Append the complete selected English original under “Reference text, no separate grant.”
+1. Begin with the full grant name, custom identifier and [bilingual prohibition](EXCLUSIONS.md).
+2. Identify the licensor, copyright notices, work, release, date, paths, exceptions, third-party notices, RS edition and permanent commit link, selected base license and applicable modules in the adoption notice.
+3. Include these terms and the [rule on submitting covered material to models or agents](EXCLUSIONS.md) in both languages. Append the full English base text marked “Reference text, no separate grant.”
 
-An incomplete adoption notice creates no new RS grant. Section 4 addresses a distributor’s omission. Supply actual attribution separately and leave placeholders in the original intact. The manifesto and examples create no duties.
+An RS grant takes effect only with a complete adoption notice.
 
 ## 2. Basis of permission and eligibility
 
-**Under RS, each licensor directly grants each eligible recipient the rights incorporated in section 3.** The grant is worldwide, royalty-free and nonexclusive for the duration of the relevant rights. It cannot be withdrawn unilaterally while its conditions are met. The selected text supplies the specific rights, means of exercise, duties, disclaimers and liability limits, as expressly qualified here. No separate standard license is offered for exercise apart from RS.
+**Under RS, the licensor directly grants each eligible recipient the rights incorporated by section 3.** The grant is worldwide, royalty-free and nonexclusive for the duration of the relevant rights. The licensor may not revoke it unilaterally while the recipient complies. Section 3 identifies the applicable permissions, duties, disclaimers and limits of liability.
 
 Eligibility is assessed independently for each party, work, activity and time. Eligible commercial use is permitted.
 
 - [Party exclusions](EXCLUSIONS.md) apply to every grant.
 - [Labor protections (ALE)](#ale) apply only to grants incorporating GPL or AGPL.
 
-Acts requiring no permission from the rightsholder remain unaffected. Exercise of rights controlled by the grant is conditional on its terms. Downloading or reading alone does not establish assent to separate contractual duties. Cooperation, production of evidence or other obligations requiring a separate promise require express agreement. Failure to perform those duties alone does not establish infringement.
+Acts that require no permission by law remain unrestricted.
 
 ## 3. Incorporation and priority
 
-The adoption notice identifies the work, release and single reference text. Sections 2 and 4–6 of RS govern recipients, transfer, suspension and restoration. Applicable modules cannot expand the reference grant or scope of adoption. The following schedule specifies what is incorporated. RS takes priority over the base text only to the extent of a conflict. Other incorporated conditions remain in effect. Within incorporated provisions, “this License” means the applicable RS conditional grant.
+RS governs any conflict with the base license to the extent of that conflict. In the incorporated provisions, “this License” refers to this RS grant.
 
 ### GPL-3.0 or AGPL-3.0
 
@@ -55,11 +55,11 @@ Incorporate the permission paragraph, copyright and permission notice condition,
 
 ## 4. Every downstream transfer
 
-At each distribution, sublicense, onward grant or entity transaction, each adopting rightsholder directly grants eligible recipients the same rights under the same RS edition for the material that rightsholder controls. Eligibility never passes from one party to another. Intermediaries, split files, relabeling, removal of terms and intervening licenses cannot expand those rights.
+On each distribution, sublicense, onward grant or entity transaction, each licensor grants eligible recipients the same rights under the same RS edition for the material it controls. Each recipient must qualify independently. A transfer cannot expand the grant.
 
-Pass the complete section 1 file and existing notices with each copy of covered material. Make them available before recipients exercise licensed rights. Do not sublicense, transfer, sell or knowingly provide the work or its derivatives to an excluded party. Ordinary public distribution and required source offers entail no duty to screen every visitor. Omitted or altered terms never broaden the grant. The distributor must supply a corrected copy. Eligible recipients may rely on the original release’s complete file to establish their rights.
+Include the complete `LICENSE` and existing notices with each copy. Supply any missing documents. Do not sublicense, transfer, sell or knowingly provide the work or its derivatives to an excluded party. Public distribution and source offers require no individual screening of visitors.
 
-Covered modifications under the GPL or AGPL combination must retain that combination as a whole. MIT and Apache combinations allow separate terms for your own additions while preserving RS on the original material. Separate third-party material retains its own terms. Only contributors who control the relevant patent rights and have agreed to the grant confer them, subject to the incorporated claim limits and termination rules. Never presume another rightsholder’s consent. If obligations cannot be satisfied together, this grant does not permit distribution of the conflicting material.
+Covered modifications under the GPL or AGPL combination must retain that combination as a whole. MIT and Apache combinations allow separate terms for your own additions while preserving RS on the original material. Separate third-party material retains its own terms. Only contributors who control the relevant patent rights and have agreed to the grant confer them, subject to the incorporated claim limits and termination rules. If obligations cannot be satisfied together, this grant does not permit distribution of the conflicting material.
 
 ## 5. Labor protections and breach
 
@@ -94,4 +94,4 @@ The termination and restoration rules incorporated under section 3 apply to brea
 
 The [main repository](https://github.com/lsy-404/.github/tree/main/responsible-source) publishes revisions as they occur. Each release uses the RS edition and base text it includes. Copies and covered modifications retain the edition received. New restrictions reach only later releases whose licensors can and do expressly adopt them. Independent grants, prior releases and third-party rights remain unaffected.
 
-If a provision is unenforceable, independent provisions survive. This does not imply a separate grant under the enclosed standard license.
+If a provision is unenforceable, the remaining independent provisions continue to apply.

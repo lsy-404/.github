@@ -2,11 +2,9 @@
 
 [Home](../README.md) · [中文](../zh/FRAMEWORK.md) · [Terms](TERMS.md)
 
-Check the release’s `LICENSE` to see whether Responsible Source (RS) applies. The rightsholder must identify the work, release and covered paths. Publishing a repository, linking to the manifesto or using another component by the same author does not extend RS to other material.
+Responsible Source (RS) applies to the work, release and paths identified in the release’s `LICENSE`.
 
-**Upstream terms take precedence.** Forks, ports and derivatives are outside RS when upstream terms prevent an independent choice of license for the whole project. Independently authored components may be assessed separately.
-
-Before adoption, check the rights in third-party code, assets and contributions, including the conditions for combining and distributing dependencies. Keep existing terms where authority or compatibility is uncertain.
+**Upstream terms take precedence.** Forks, ports and derivatives fall outside RS when upstream terms bar relicensing the whole project. Independently authored components may be assessed separately.
 
 ## Select one reference text
 
@@ -21,16 +19,6 @@ Before adoption, check the rights in third-party code, assets and contributions,
 
 ## Adoption and distribution
 
-For **GPL-3.0 under Responsible Source**, begin `LICENSE` with the full name, custom identifier and [bilingual prohibition](EXCLUSIONS.md). Follow with the scope and basis of the grant as specified in [section 1](TERMS.md).
+For **GPL-3.0 under Responsible Source**, the machine-readable identifier is `LicenseRef-GPL-3.0-under-RS`.
 
-> The licensor reserves all ungranted rights. Eligible recipients receive the rights and assume the duties of the enclosed GPL version 3 as incorporated and qualified by the accompanying RS edition. The same conditions govern every transfer. The enclosed text supplies no separate standard GPL grant.
-
-A machine-readable field may use `LicenseRef-GPL-3.0-under-RS` to identify the full terms. A base identifier, badge or link cannot replace the license file.
-
-Anyone distributing a modification must meet the incorporated GPL source obligations and supply the full RS file. Each recipient qualifies independently under the same edition. Omitting the file does not confer a separate standard GPL grant. A license obtained independently from an authorized rightsholder continues on its own terms.
-
-## Related licenses
-
-Party exclusions conflict with [section 5 of the Open Source Definition](https://opensource.org/osd), so RS describes its terms as source-available. Incorporation alone does not guarantee compatibility. GPL and AGPL sections 7 and 10 address removal of further restrictions and automatic licensing. [Section 3 of RS](TERMS.md) defines what is incorporated.
-
-The [Organization for Ethical Source](https://ethicalsource.dev/) promotes ethical responsibility in technology communities. The [Hippocratic License 3](https://firstdonoharm.dev/) already offers human rights protections and optional modules. The [Anti-996 License](https://github.com/kattgu7/Anti-996-License) puts labor conditions into a software license.
+Prepare the `LICENSE` file under [section 1](TERMS.md). When distributing a modified version, include the complete license file and provide corresponding source as required by the incorporated GPL provisions.
