@@ -4,11 +4,15 @@
 
 <a id="zh"></a>
 
-这是我对[人权](https://www.un.org/zh/about-us/universal-declaration-of-human-rights)的理解和坚守，——我们是谁——一个名为人类的生物，一个名为人类的社会。
+## 我们是谁？
+
+**一个名为人类的生物，一个名为人类的社会。**
 
 <a id="en"></a>
 
-This is how I understand [human rights](https://www.un.org/en/about-us/universal-declaration-of-human-rights) and what I stand for. Who are we? A creature named human, a society named humanity.
+## Who are we?
+
+**A creature named human, a society named humanity.**
 
 ## 授权 / Licensing
 
