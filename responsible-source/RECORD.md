@@ -2,9 +2,9 @@
 
 [首页 / Home](README.md) · [复核程序](zh/REVIEW.md) · [Review process](en/REVIEW.md) · [提交历史 / History](https://github.com/lsy-404/.github/commits/main/responsible-source/)
 
-只有已签署且到达生效时间的版本可供采用。既有发行版沿用随附的许可。
+采用 RS 时，以本页登记的署名和生效时间为准。版本经签署并到达生效时间后方可采用。既有发行版沿用随附许可。
 
-Only signed editions whose effective date has arrived are available for adoption. Existing releases retain the licenses they carry.
+Check the signature and effective time recorded here before adopting RS. An edition becomes available for adoption once signed and effective. Existing releases keep their accompanying licenses.
 
 | 日期 / Date | 版本 / Revision | 状态 / Status |
 | --- | --- | --- |

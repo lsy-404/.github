@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [中文](../zh/FRAMEWORK.md) · [Terms](TERMS.md)
 
-Responsible Source (RS) applies only to the works and releases a rightsholder expressly designates. Publishing a repository, linking the manifesto or using another component by the same author does not constitute adoption.
+Check the release’s `LICENSE` to see whether Responsible Source (RS) applies. The rightsholder must identify the work, release and covered paths. Publishing a repository, linking to the manifesto or using another component by the same author does not extend RS to other material.
 
 **Upstream terms take precedence.** Forks, ports and derivatives are outside RS when upstream terms prevent an independent choice of license for the whole project. Independently authored components may be assessed separately.
 
@@ -21,7 +21,7 @@ Before adoption, check the rights in third-party code, assets and contributions,
 
 ## Adoption and distribution
 
-For **GPL-3.0 under Responsible Source**, begin `LICENSE` with the full name, custom identifier and [bilingual prohibition](EXCLUSIONS.md). Follow with the scope and basis of the grant as specified in [section 1](TERMS.md).
+For **GPL-3.0 under Responsible Source**, begin `LICENSE` with the full name, custom identifier and [bilingual prohibition](EXCLUSIONS.md). Follow with the scope and basis of the grant and the status of any exclusion decisions as specified in [section 1](TERMS.md).
 
 > The licensor reserves all ungranted rights. Eligible recipients receive the rights and assume the duties of the enclosed GPL version 3 as incorporated and qualified by the accompanying RS edition. The same conditions govern every transfer. The enclosed text supplies no separate standard GPL grant.
 

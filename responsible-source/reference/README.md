@@ -2,9 +2,9 @@
 
 [首页 / Home](../README.md) · [中文授权条款](../zh/TERMS.md) · [English terms](../en/TERMS.md)
 
-本目录保存四份未经编辑的英文全文，取自 [SPDX License List 固定提交](https://github.com/spdx/license-list-data/tree/8ef412df51e71cd92dafdf837676973375627222/text)。文件名标识原文，不表示项目已按这些标准许可授权。只有采用声明选定的一份文件参与引用。中文文件解释 RS 的适用规则，英文原文保持不变。
+本目录按 [SPDX License List 固定版本](https://github.com/spdx/license-list-data/tree/8ef412df51e71cd92dafdf837676973375627222/text)保存四份英文许可全文。采用声明须从中选定一份。具体引用哪些条款、向谁授予哪些权利，见 RS 授权条款第 2 至 4 条。文件名仅标识原文。
 
-This directory preserves four unedited English texts from a [fixed revision of the SPDX License List](https://github.com/spdx/license-list-data/tree/8ef412df51e71cd92dafdf837676973375627222/text). Filenames identify documents, not the license of a project. An adoption notice selects exactly one text. The Chinese documents explain the RS rules without altering the English originals.
+These four English texts are reproduced verbatim from a [fixed revision of the SPDX License List](https://github.com/spdx/license-list-data/tree/8ef412df51e71cd92dafdf837676973375627222/text). The adoption notice selects one. Sections 2–4 of the RS terms specify which provisions apply, who qualifies and what rights they receive. Filenames identify the original texts only.
 
 | 完整原文 / Full text | 固定来源 / Pinned source | 许可发布页 / License page |
 | --- | --- | --- |

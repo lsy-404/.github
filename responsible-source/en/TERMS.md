@@ -6,11 +6,11 @@ If the two texts differ in meaning, the English terms control. Translation corre
 
 ## 1. Scope and adoption
 
-Each licensor grants rights only in the work and release identified in the adoption notice and only to the extent authorized. All ungranted rights are reserved. Receipt of a reference text, browsing a page, possession of a copy or common account ownership creates no RS grant without an adoption notice.
+The licensor reserves all rights not expressly granted. The grant covers only the works and releases named in the adoption notice and only to the extent the licensor controls the rights. Reading a page, obtaining a copy or receiving the base text cannot substitute for that notice. Other works under the same account require separate adoption.
 
 After [checking eligibility](FRAMEWORK.md), supply the following materials in order in one `LICENSE` file for each release.
 
-1. The full grant name and a custom source-available license identifier, immediately followed by the bilingual prohibition in [section 1 of Party Exclusions](EXCLUSIONS.md). Include that section only once.
+1. The full grant name and a custom source-available license identifier, immediately followed by the bilingual prohibition in [section 1 of Party Exclusions](EXCLUSIONS.md). Include this notice exactly once at the start of the file, even when no decision is active.
 2. The licensor, copyright notices, work, release and date, covered paths, exceptions and third-party notices. Identify the RS edition and permanent commit link, one selected base text, applicable modules and the exclusion decisions adopted for this release with their scope and dates. State “no active decisions” when none are in force.
 3. These terms, the [review process](REVIEW.md), the rest of [Party Exclusions](EXCLUSIONS.md), [labor protections](ALE.md) where applicable and the complete adopted decisions, in both languages. Append the complete selected English original under “Reference text, no separate grant.”
 

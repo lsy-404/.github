@@ -22,15 +22,15 @@
 
 The stop instruction also applies to models invoked by independent users. Users retain their own permission to work directly or with other tools. They must not knowingly provide restricted material to the model for continued processing. Tools running independently of that model, unrelated files and statutory freedoms remain unaffected.
 
-**Activation.** Both initial activation and renewal require the review below. Adoption of RS includes the then-effective Anthropic decision covering that work. Place the activities, release, paths, start and expiry times in UTC and public decision link beside the prohibition. Specify which model operations are covered. If no decision is in force, indicate this under [section 1 of the terms](TERMS.md).
+**Activation.** The notice states the limits of permission. Both initial activation and renewal require the review below. Adoption of RS includes the then-effective Anthropic decision covering that work. Place the activities, release, paths, start and expiry times in UTC and public decision link beside the prohibition. Specify which model operations are covered. If no decision is in force, indicate this under [section 1 of the terms](TERMS.md).
 
 ## 2. Grounds for a proposal
 
 The proposer must establish all four points:
 
-1. Identify a party, specific conduct and dates. Nationality, industry, employment, brand or corporate affiliation alone cannot justify a proposal.
+1. Identify a party, the specific policy or conduct and relevant dates. Nationality, industry, employment, brand or corporate affiliation alone cannot justify a proposal.
 2. In a specified activity the party obtains or seeks to use the covered work while materially obstructing others from conducting comparable research, accessing corresponding results or exercising sharing rights granted by the license.
-3. Evidence connects that conduct to actual harm or a verifiable risk to a particular work or its community. Address legitimate considerations such as safety and privacy and explain why a restriction remains necessary.
+3. Use verifiable public policies, records of conduct or other primary evidence to connect the barrier to actual harm or a verifiable risk to a specific work or its community. Address legitimate considerations such as safety and privacy and explain why a restriction remains necessary.
 4. The proposed measure is the narrowest adequate response after considering remediation and clarification. If restricting one activity suffices, a blanket exclusion is prohibited.
 
 Each decision requires [public review](REVIEW.md) and express adoption by the licensor for the release. Unlisted parties, activities and works stay outside its scope. No industry or product name automatically extends a listing.
@@ -41,10 +41,12 @@ For the duration of the decision, the named party receives no permission under t
 
 You must not knowingly circumvent a decision through an intermediary, targeted delivery or sublicensing. Publishing required source, offering ordinary public downloads or merely installing developer tools does not by itself amount to circumvention. An independent user cannot grant a service provider separate rights to retain, train on or evaluate the work on the provider’s own behalf.
 
-### Basis for the Anthropic provision
+### Grounds for excluding Anthropic
 
-The [December 18, 2026 announcement](https://www.anthropic.com/news/expanding-safeguards-ai-research) explains proposed restrictions on pretraining research and the safety rationale. This raises a concern about reciprocity in research. The announcement alone cannot establish use of a particular project or specific harm. Section 1 identifies proposed restrictions without finding a breach. Review must assess each activity separately. The provision itself is not evidence.
+In its [December 18, 2026 announcement](https://www.anthropic.com/news/expanding-safeguards-ai-research), Anthropic announced that, starting with its next Opus model, it would block users from conducting research on large language model pretraining with that model for safety reasons. Its internal research models remain exempt.
+
+I share my work on the principle of reciprocity. I reject one-way access to research. I withhold permission from Anthropic, PBC and those acting on its behalf for the activities specified in the active decision adopted with the release under section 1.
 
 ## 4. Removal
 
-A decision must specify observable conditions for relief, such as removing an access barrier, ending the conduct or supplying evidence that overturns a finding. Correction, withdrawal or expiry under the [review process](REVIEW.md) restores permission for affected releases under [section 6](TERMS.md). The register records decisions and cannot rewrite past editions.
+A decision must specify observable conditions for relief, such as lifting an access or research restriction, ending the conduct or supplying evidence that overturns a finding. Correction, withdrawal or expiry under the [review process](REVIEW.md) restores permission for affected releases under [section 6](TERMS.md). The register records decisions and cannot rewrite past editions.

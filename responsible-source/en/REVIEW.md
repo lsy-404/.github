@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [中文](../zh/REVIEW.md) · [Public record](../RECORD.md)
 
-Whoever proposes a restriction bears the burden of showing what happened, how narrowly the restriction can be drawn and what would end it. No individual determination takes effect without public reasons, independent review and an expiry date.
+The proposer bears the burden of proof. Explain what happened, why a restriction is necessary, how far it reaches and what will end it. A decision takes effect only after independent review and publication of its reasons and expiry date.
 
 ## 1. Decision makers
 
@@ -14,7 +14,7 @@ Each case requires a reviewer with no direct interest in either party or the pro
 
 Use the [Other issues form](https://github.com/lsy-404/.github/issues/new?template=13-Others_EN.yml) for proposals, responses, corrections and appeals. Identify the work and release, actor, dates, relevant clause, verifiable evidence, proposed scope and conditions for lifting the restriction. Keep workers’ identities, raw pay records, secrets and private correspondence out of public reports. Provide anonymized summaries where disclosure would be unsafe.
 
-Evidence must include a verifiable public statement by a party, a final judicial or regulatory finding, or at least two independent primary sources that corroborate each other. Repeated coverage of a single source counts once. An anonymous report may start an inquiry but cannot alone support a decision. The proposer must address contrary evidence and less restrictive alternatives. Unresolved material disputes leave permissions unchanged.
+Evidence must include a verifiable public policy, statement or other public document issued by a party, a final judicial or regulatory finding, or at least two independent primary sources that corroborate each other. Repeated coverage of a single source counts once. An anonymous report may start an inquiry but cannot alone support a decision. The proposer must address contrary evidence and less restrictive alternatives. Unresolved material disputes leave permissions unchanged.
 
 ## 3. Notice, decision and expiry
 

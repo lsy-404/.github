@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [中文](../zh/ALE.md) · [Review and appeals](REVIEW.md)
 
-These Anti-Labor Exploitation (ALE) terms apply only to RS grants incorporating AGPL-3.0 or GPL-3.0. They define the applicable labor conditions and remedies.
+These Anti-Labor Exploitation (ALE) terms apply only to RS grants incorporating AGPL-3.0 or GPL-3.0. They set out protections for workers, duties to remedy violations and conditions for suspending and restoring permission.
 
 ## 1. Covered relationships
 
@@ -21,7 +21,7 @@ A report must identify the employment relationship connected to the work, conduc
 
 The responsible party has 30 calendar days after written notice to cure, running concurrently with the response period. Stop unsafe activity immediately when a person faces an ongoing physical danger. Remedies may include back pay, compensatory rest, protective equipment or reversing retaliation. Show the outcome through redacted evidence. Close and record a fully remedied case.
 
-Only after both periods end, the breach continues and review supports the finding may the licensor suspend permission for the responsible party to use the work in the affected project activities. The decision must identify suspended and unaffected activities and the proof required for restoration. It cannot reach uninvolved affiliates, personal projects or downstream users.
+The licensor may suspend the responsible party’s permission only for affected project activities and only if independent review confirms that the breach continues after both the 30-day cure period and the response period have ended. The decision must identify suspended and unaffected activities and the proof required for restoration. It cannot reach uninvolved affiliates, personal projects or downstream users.
 
 ## 4. Restoration
 

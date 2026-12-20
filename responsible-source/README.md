@@ -16,7 +16,7 @@
 
 [《世界人权宣言》](https://www.un.org/zh/about-us/universal-declaration-of-human-rights)第 27 条的两款，对我同样重要。每个人都有权分享科学进步及其带来的福祉，创造这些成果的人也有权保护自己由此享有的精神和物质利益。写代码时，我既是受益者，也是创造者。
 
-这条红线也约束我。若我要限制别人，我就有责任拿出证据，听取对方的回应，接受独立复核。理由不再成立，我就应当解除限制。判断错了，我就应当公开更正。
+**限制别人的权力，也要受到限制。** 谁受到限制，谁就有权知道理由、查看证据、提出异议。我有责任听取回应，接受独立复核。理由消失，我就解除限制。判断错了，我就公开更正。
 
 这是我对人权的理解，也是我的坚守。
 
@@ -34,7 +34,7 @@ I draw the line at human dignity. I can give you my work for free. I cannot volu
 
 Both parts of Article 27 of the [Universal Declaration of Human Rights](https://www.un.org/en/about-us/universal-declaration-of-human-rights) matter equally to me. Everyone has a right to share in the benefits of scientific progress. Those who create that knowledge also have a right to protect the moral and material interests that come from their work. When I write code, I am both a beneficiary and a creator.
 
-That same line binds me, too. If I restrict someone else’s freedom, I owe them evidence, a chance to respond and an independent review. When the grounds fall away, I must lift the restriction. When I get it wrong, I must correct the record publicly.
+**My power to restrict others must have limits too.** If I restrict your use of my work, you have the right to know why, see the evidence and challenge my decision. I must listen to your response and submit my decision to independent review. When the reasons no longer hold, I must lift the restriction. When I get it wrong, I must correct the record publicly.
 
 This is what human rights mean to me, and what I stand for.
 
