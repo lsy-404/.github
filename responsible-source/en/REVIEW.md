@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [中文](../zh/REVIEW.md) · [Public record](../RECORD.md)
 
-**Draft.** Whoever proposes a restriction bears the burden of showing what happened, how narrowly the restriction can be drawn and what would end it. No individual determination takes effect without public reasons, independent review and an expiry date.
+Whoever proposes a restriction bears the burden of showing what happened, how narrowly the restriction can be drawn and what would end it. No individual determination takes effect without public reasons, independent review and an expiry date.
 
 ## 1. Decision makers
 

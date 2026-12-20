@@ -2,7 +2,7 @@
 
 [首页](../README.md) · [English](../en/ALE.md) · [申诉与复核](REVIEW.md)
 
-**草案，仅适用于引用 AGPL-3.0 或 GPL-3.0 的 RS 授权。** ALE 源自 Anti-Labor Exploitation（反劳动剥削）。本模块独立规定劳动条件及救济，不自动引入其他版本的 ALE 文本。
+劳动保障条款（Anti-Labor Exploitation，ALE）仅适用于引用 AGPL-3.0 或 GPL-3.0 的 RS 授权。劳动条件和救济以本条款为准。
 
 ## 1. 适用关系
 

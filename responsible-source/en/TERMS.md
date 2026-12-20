@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [中文](../zh/TERMS.md) · [Reference texts](../reference/README.md)
 
-**Inactive discussion draft.** These terms describe a future adoption. Section numbers correspond across languages. If meanings diverge, the English terms control and the translation must be corrected publicly.
+If the two texts differ in meaning, the English terms control. Translation corrections belong in the [public record](../RECORD.md).
 
 ## 1. Scope and adoption
 

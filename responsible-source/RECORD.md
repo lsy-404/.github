@@ -2,24 +2,14 @@
 
 [首页 / Home](README.md) · [复核程序](zh/REVIEW.md) · [Review process](en/REVIEW.md) · [提交历史 / History](https://github.com/lsy-404/.github/commits/main/responsible-source/)
 
-## 生效状态 / Status
+只有已签署且到达生效时间的版本可供采用。既有发行版沿用随附的许可。
 
-| 类别 / Category | 状态 / Status |
-| --- | --- |
-| 框架 / Framework | 2026-12-20 · 条件授权讨论稿，未生效 / Conditional grant proposal, inactive |
-| 正式版本 / Effective editions | 无 / None |
-| 已采用的项目 / Adopting projects | 无 / None |
-| 生效中的限制 / Active restrictions | 无，Anthropic 禁止条款尚未启动 / None, the Anthropic prohibition is inactive |
-| 申诉与恢复 / Appeals and restorations | 无 / None |
+Only signed editions whose effective date has arrived are available for adoption. Existing releases retain the licenses they carry.
 
-只有已签署并到达生效时间的正式条目才可供新发行版采用。已发布的项目继续按各自随附的许可执行。本页不替代这些文件。示例和讨论不计入名单。
-
-Only signed formal entries whose effective time has arrived are available for adoption by new releases. Existing projects retain the licenses distributed with them. This page cannot replace those files. Examples and discussion do not constitute listings.
-
-## 修订历史 / Revision history
-
-- 2026-12-20 · [首次讨论稿](https://github.com/lsy-404/.github/tree/c0ca5de86d295f2cedfbd8489e1775f580ee028a/responsible-source)提出四种独立方案。 / The [first draft](https://github.com/lsy-404/.github/tree/c0ca5de86d295f2cedfbd8489e1775f580ee028a/responsible-source) proposed four independent profiles.
-- 2026-12-20 · 本次讨论稿保留基础许可全文，以 RS 为授权依据，逐层核定接收者资格。两稿均未生效。 / This revision preserves the full reference texts and makes RS the basis of the grant at every transfer. Neither draft is effective.
+| 日期 / Date | 版本 / Revision | 状态 / Status |
+| --- | --- | --- |
+| 2026-12-20 | [条件授权 / Conditional grant](https://github.com/lsy-404/.github/tree/e07ecf1b40c8f7d409442bebbcb4f6606c7b4dd6/responsible-source) | 提案 / Proposed |
+| 2026-12-20 | [初版 / Initial proposal](https://github.com/lsy-404/.github/tree/c0ca5de86d295f2cedfbd8489e1775f580ee028a/responsible-source) | 已取代 / Superseded |
 
 ## 记录规则 / Recording rules
 
