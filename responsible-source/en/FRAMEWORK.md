@@ -21,4 +21,4 @@ Responsible Source (RS) applies to the work distributed with the `LICENSE` file,
 
 For **GPL-3.0 under Responsible Source**, the machine-readable identifier is `LicenseRef-GPL-3.0-under-RS`.
 
-Prepare a short English `LICENSE` with links to `main` under [section 1](TERMS.md). When distributing a modified version, include the complete license file and provide corresponding source as required by the incorporated GPL provisions.
+Include a short English notice linking to `main` and the full base license text in `LICENSE` under [section 1](TERMS.md). When distributing a modified version, include the complete license file and provide corresponding source as required by the incorporated GPL provisions.

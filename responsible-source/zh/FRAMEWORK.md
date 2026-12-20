@@ -21,4 +21,4 @@ Responsible Source（RS）适用于随 `LICENSE` 分发的作品，列明的例�
 
 以 **GPL-3.0 under Responsible Source** 为例，机器可读标识为 `LicenseRef-GPL-3.0-under-RS`。
 
-按[授权条款第 1 条](TERMS.md)编写英文简版 `LICENSE` 并引用 `main` 上的条款。分发修改版时，随附完整许可文件，并按 GPL 的要求提供相应源码。
+按[授权条款第 1 条](TERMS.md)在 `LICENSE` 中用英文简述授权，引用 `main` 上的条款，并附上基础许可全文。分发修改版时，随附完整许可文件，并按 GPL 的要求提供相应源码。
