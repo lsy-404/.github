@@ -14,7 +14,7 @@ Begin `LICENSE` with a short English notice naming the work, licensor, grant and
 
 **Under RS, the licensor directly grants each eligible recipient the rights incorporated by section 3.** The grant is worldwide, royalty-free and nonexclusive for the duration of the relevant rights. The licensor may not revoke it unilaterally while the recipient complies. Section 3 identifies the applicable permissions, duties, disclaimers and limits of liability.
 
-Eligibility is assessed independently for each party, work, activity and time. Eligible commercial use is permitted.
+Eligibility is assessed independently for each party, work, activity and time. Commercial use is permitted only where the selected base text allows it.
 
 - [Party exclusions](EXCLUSIONS.md) apply to every grant.
 - [Labor protections (ALE)](#ale) apply only to grants incorporating GPL or AGPL.
@@ -46,6 +46,10 @@ Incorporate [Apache 2.0](../reference/Apache-2.0.txt) sections 1–4 and 6–9, 
 ### MIT
 
 Incorporate the permission paragraph, copyright and permission notice condition, full disclaimer and liability limits of [MIT](../reference/MIT.txt). RS sections 2 and 4 govern recipients and sublicensing under that paragraph. RS adds no express patent grant to this combination.
+
+### CC
+
+Incorporate sections 1–8 of the [selected CC 4.0 text](../reference/README.md#cc). Attribution and any NonCommercial, NoDerivatives or ShareAlike conditions in that text apply. “This Public License” means this RS grant. RS section 4 replaces section 2(a)(5) of the base text. Where ShareAlike applies, section 3(b)(1) requires the same CC text under RS for shared adaptations. Labor protections do not apply.
 
 ## 4. Every downstream transfer
 

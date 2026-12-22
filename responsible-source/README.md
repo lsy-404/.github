@@ -7,9 +7,9 @@
 
 ## 授权 / Licensing
 
-Responsible Source（RS）是源码可用的附加授权框架。每份授权引用一份基础许可，允许符合条件的商业使用。相同条件适用于下游接收者。
+Responsible Source（RS）是源码可用的附加授权框架。每份授权引用一份基础许可，商用范围由所选条款决定。相同条件适用于下游接收者。
 
-Responsible Source (RS) is a source-available licensing framework. Each grant incorporates one base text, permits eligible commercial use and carries the same conditions downstream.
+Responsible Source (RS) is a source-available licensing framework. Each grant incorporates one base text and carries the same conditions downstream. The selected terms determine whether commercial use is permitted.
 
 | 授权名称 / Grant name | 引用原文 / Reference | 劳动保障 / ALE | 主体排除 / Exclusions |
 | --- | --- | :---: | :---: |
@@ -17,6 +17,7 @@ Responsible Source (RS) is a source-available licensing framework. Each grant in
 | GPL-3.0 under Responsible Source | [GPL v3](reference/GPL-3.0-only.txt) | ✓ | ✓ |
 | Apache-2.0 under Responsible Source | [Apache 2.0](reference/Apache-2.0.txt) | — | ✓ |
 | MIT under Responsible Source | [MIT](reference/MIT.txt) | — | ✓ |
+| CC under Responsible Source | [CC 4.0](reference/README.md#cc) | — | ✓ |
 
 | 中文 | English |
 | --- | --- |
